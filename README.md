@@ -1,0 +1,3 @@
+# Lisova assets
+
+Public library of redistributable game assets. Budget: USD 0. Only free standard GitHub-hosted Linux runners in this public repository, ordinary Git storage, no LFS, paid APIs, artifacts, caches or larger runners. No paid purchases. CC0 or individually verified free commercial and redistribution licenses only; preserve attribution and original license files. Do not execute downloaded files. Initial batch consists of six CC0 archive candidates with pinned SHA-256. Files are not considered acquired until a successful verification and commit. Account billing settings have not been independently verified. Stop on any cost uncertainty.
