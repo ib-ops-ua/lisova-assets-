@@ -1,0 +1,35 @@
+name: Lisova free CC0 acquisition
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/acquire-cc0.yml'
+permissions:
+  contents: write
+concurrency:
+  group: lisova-cc0
+  cancel-in-progress: false
+jobs:
+  acquire:
+    if: ${{ github.event.repository.private == false && github.repository == 'ib-ops-ua/lisova-assets-' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          lfs: false
+      - name: Download and verify free archives
+        run: python3 scripts/acquire.py
+      - name: Commit verified assets and report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cc0 catalog/download-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Acquire verified CC0 assets"
+            git push origin HEAD:main
+          fi
+          python3 -c 'import json; r=json.load(open("catalog/download-report.json")); print("Verified:",sum(x["status"]=="verified" for x in r)); assert any(x["status"]=="verified" for x in r), "No archives verified"'
