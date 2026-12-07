@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Universal-Animation-Library-Standard.zip",
+    "sha256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+    "author": "Quaternius",
+    "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/characters-1/Universal-Animation-Library-Standard.zip",
+    "status": "verified",
+    "bytes": 15904933,
+    "model_files": 4,
+    "license_files": [
+      "Universal Animation Library[Standard]/License.txt"
+    ]
+  },
+  {
+    "name": "Universal-Animation-Library-2-Standard.zip",
+    "sha256": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68",
+    "author": "Quaternius",
+    "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Animation-Library-2-Standard.zip",
+    "status": "verified",
+    "bytes": 18735003,
+    "model_files": 7,
+    "license_files": [
+      "Universal Animation Library 2[Standard]/License.txt"
+    ]
+  },
+  {
+    "name": "Universal-Base-Characters-Standard.zip",
+    "sha256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40",
+    "author": "Quaternius",
+    "source": "https://quaternius.com/packs/universalbasecharacters.html",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Base-Characters-Standard.zip",
+    "status": "rejected",
+    "reason": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '75', '--max-filesize', '94371840', '--output', '/tmp/tmposqip6wg/Universal-Base-Characters-Standard.zip', 'https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Base-Characters-Standard.zip']' returned non-zero exit status 63."
+  },
+  {
+    "name": "kenney_furniture-kit.zip",
+    "sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_furniture-kit.zip",
+    "status": "verified",
+    "bytes": 5130729,
+    "model_files": 420,
+    "license_files": [
+      "License.txt"
+    ]
+  },
+  {
+    "name": "kenney_nature-kit.zip",
+    "sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_nature-kit.zip",
+    "status": "verified",
+    "bytes": 10537521,
+    "model_files": 987,
+    "license_files": [
+      "License.txt"
+    ]
+  },
+  {
+    "name": "kenney_food-kit.zip",
+    "sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/food-kit",
+    "license": "CC0-1.0",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_food-kit.zip",
+    "status": "verified",
+    "bytes": 4606270,
+    "model_files": 600,
+    "license_files": [
+      "License.txt"
+    ]
+  }
+]
